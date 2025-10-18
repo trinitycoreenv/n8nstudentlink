@@ -1,0 +1,9 @@
+# n8n docker volumes
+/data/
+/postgres_data/
+
+# environment files
+.env
+
+# archives
+*.zip
